@@ -1,0 +1,1 @@
+# Legacy AdventOfCode Puzzle solutions
